@@ -7,13 +7,13 @@
 | 项目 | 描述 | 相关文章 |
 | ---- | ---- | ----- |
 | [hexo-theme-freemind](https://github.com/wzpan/hexo-theme-freemind) | Most powerful bootstrap theme for hexo. | [Freemind - Yet Another Bootstrap Theme for Hexo](http://www.hahack.com/codes/hexo-theme-freemind/) |
-| [hexo-theme-wixo](https://github.com/wzpan/hexo-theme-wixo) | A wiki theme for Hexo. | [Wixo - a wiki theme for Hexo](http://localhost:4000/codes/hexo-theme-wixo/) |
+| [hexo-theme-wixo](https://github.com/wzpan/hexo-theme-wixo) | A wiki theme for Hexo. | [Wixo - a wiki theme for Hexo](http://hahack.com/codes/hexo-theme-wixo/) |
 
 ## generator
 
 | 项目 | 描述 | 相关文章 |
 | ---- | ---- | ----- |
-| [hexo-generator-search](https://github.com/PaicHyperionDev/hexo-generator-search) | A plugin to generate search data for Hexo. | [jQuery-based Local Search Engine for Hexo](http://localhost:4000/codes/local-search-engine-for-hexo/) |
+| [hexo-generator-search](https://github.com/PaicHyperionDev/hexo-generator-search) | A plugin to generate search data for Hexo. | [jQuery-based Local Search Engine for Hexo](http://hahack.com/codes/local-search-engine-for-hexo/) |
 
 ## 渲染器
 
